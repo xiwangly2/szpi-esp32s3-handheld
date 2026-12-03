@@ -9,7 +9,7 @@ Transcoding stays on the PC using `tools/powershell/convert-video.ps1`.
 
 | Target | Runtime / storage | Evidence |
 | --- | --- | --- |
-| AWS | Lambda Node 22 + HTTP API + private S3 | Deployed in ap-east-1; upload, redirect, full download and SHA256 verified |
+| AWS | Lambda Node 26 + HTTP API + private S3 | Deployed in ap-east-1. On Node 26, verified health, information, media redirects, S3 range reads, and upload ticket issuance. |
 | Cloudflare | Worker + private R2 | Bundle and signature tests pass; Terraform validates; not deployed to an account |
 | Tencent | SCF HTTP container + private COS | Native SDK signature test and Terraform validation; no cloud deployment |
 | Alibaba | FC v3 HTTP container + private OSS | Native SDK signature test and Terraform validation; no cloud deployment |

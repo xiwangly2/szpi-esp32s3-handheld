@@ -84,7 +84,7 @@ resource "aws_lambda_function" "media" {
   function_name    = var.name
   description      = "SZPI media upload tickets and private download redirects"
   role             = aws_iam_role.lambda.arn
-  runtime          = "nodejs22.x"
+  runtime          = "nodejs26.x"
   handler          = "index.handler"
   filename         = data.archive_file.function.output_path
   source_code_hash = data.archive_file.function.output_base64sha256
